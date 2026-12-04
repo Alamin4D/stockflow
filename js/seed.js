@@ -23,6 +23,7 @@ export function demoState() {
   const ids = specs.map(([name, sku, category, price, stock, threshold]) =>
     store.addProduct({ name, sku, category, price, stock, threshold }),
   );
+  
   const customers = [
     ["Olivia Rhye", "olivia@example.com"],
     ["Phoenix Baker", "phoenix@example.com"],
