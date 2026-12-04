@@ -906,6 +906,7 @@ function exportData(type) {
   );
   toast("Your CSV report is ready.");
 }
+
 function showHelp() {
   modal = { type: "help" };
   openModal(
