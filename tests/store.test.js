@@ -440,3 +440,4 @@ test("all activity entries include a description and timestamp", () => {
     assert.ok(Number.isFinite(Date.parse(a.createdAt)));
   }
 });
+
