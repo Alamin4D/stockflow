@@ -430,6 +430,7 @@ test("CSV export escapes quotes and neutralizes spreadsheet formulas", () => {
     '"\'=SUM(A1)","Hello ""world""","2"',
   );
 });
+
 test("all activity entries include a description and timestamp", () => {
   const { store, id, order } = setup();
   store.adjustStock(id, "add", 1, "X");
@@ -440,4 +441,3 @@ test("all activity entries include a description and timestamp", () => {
     assert.ok(Number.isFinite(Date.parse(a.createdAt)));
   }
 });
-
